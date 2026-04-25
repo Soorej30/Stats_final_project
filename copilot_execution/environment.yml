@@ -1,0 +1,29 @@
+name: copilot_execution
+channels:
+  - defaults
+dependencies:
+  - python=3.8
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - statsmodels
+  - jupyterlab
+  - ipykernel
+  - pytest
+  - pyyaml
+  - notebook
+  - conda-pack
+  - html5lib
+  - lxml
+  - requests
+  - beautifulsoup4
+  - plotly
+  - seaborn
+  - scipy
+  - jupyter
+  - pip:
+      - python-pptx
+      - nbconvert
+      - nbformat

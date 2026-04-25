@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+jupyter
+notebook
+python-pptx
+quarto

@@ -1,0 +1,78 @@
+You are a data scientist and statistician helping with a university statistics project. Store all your data and code in <folder name> folder
+
+CONTEXT:
+I have a dataset in cleaned_data/combined_data_by_year.csv. The column descriptions are in cleaned_data/field_descriptions.csv.
+Your job is to:
+1. Propose a clear, realistic business problem statement based on the data
+2. Generate 5 specific, testable business questions from that problem
+3. Perform statistical and data analysis to answer those questions
+4. Produce a final polished report or presentation from the results
+
+---
+
+STEP 1 - PROBLEM STATEMENT & BUSINESS QUESTIONS
+
+Based on the dataset provided, write:
+- A 2-3 sentence business problem statement that is addressable through statistical modeling
+- 5 specific business questions derived from that problem, each of which can be answered
+  using at least one of the following: bootstrapping, regression, ANOVA, generalized
+  linear models, hypothesis testing, or confidence intervals
+- For each question, note which statistical method(s) you recommend and why
+
+---
+
+STEP 2 - DATA EXPLORATION & CLEANING
+
+Write Python (or R) code to:
+- Load and inspect the dataset (shape, dtypes, head, missing values, summary stats)
+- Clean the data (handle nulls, fix types, remove or flag outliers)
+- Generate exploratory visualizations: distributions, correlations, and any
+  group-level comparisons relevant to the business questions
+- Print a brief written summary of key findings from the EDA
+
+---
+
+STEP 3 - STATISTICAL MODELING
+
+For each of the 5 business questions, write code that:
+- Applies the recommended statistical method
+- States the assumptions of that method and checks them where possible
+  (e.g., normality, homoscedasticity, independence)
+- Produces model output: coefficients, p-values, confidence intervals,
+  effect sizes, or other relevant metrics
+- Writes a plain-English interpretation of the result (2-4 sentences)
+  that directly answers the business question
+
+---
+
+STEP 4 - FINAL REPORT / PRESENTATION
+
+Generate a self-contained output (your choice of format below) that includes:
+- Title, author placeholder, and date
+- Problem statement and the 5 business questions
+- EDA summary with embedded charts
+- For each question: the method used, assumptions checked, model output, and interpretation
+- A conclusions section summarizing what the analysis found overall
+- A limitations section noting where the models may fall short or where
+  assumptions were violated
+
+Output format: generate EITHER
+  (a) a well-structured HTML report using matplotlib/seaborn figures saved inline, OR
+  (b) a multi-slide PowerPoint deck using python-pptx, OR
+  (c) an R Markdown / Quarto document that renders to PDF or HTML
+State which format you chose and why before writing the code.
+
+---
+
+CONSTRAINTS & STYLE REQUIREMENTS
+- All code must be fully runnable end-to-end with no placeholders left unfilled
+- Use clear section headers and inline comments throughout the code
+- Every chart must have a title, labeled axes, and a one-sentence caption
+- Every statistical result must be accompanied by a plain-English interpretation
+- Do not skip assumption checking -- flag violations explicitly rather than ignoring them
+- If the dataset has fewer than 30 observations per group, note this as a limitation
+
+---
+
+BEGIN by confirming the dataset you have received (columns, row count, data types),
+then proceed through Steps 1 to 4 in order.

@@ -1,0 +1,90 @@
+{
+  "dataset_info":{
+    "row_count":739544,
+    "col_count":25,
+    "columns":[
+      "AREA",
+      "ST",
+      "STATE",
+      "OCC_CODE",
+      "OCC_TITLE",
+      "GROUP",
+      "TOT_EMP",
+      "EMP_PRSE",
+      "MEAN_PRSE",
+      "H_MEAN",
+      "H_PCT10",
+      "H_PCT25",
+      "H_MEDIAN",
+      "H_PCT75",
+      "H_PCT90",
+      "A_MEAN",
+      "A_PCT10",
+      "A_PCT25",
+      "A_MEDIAN",
+      "A_PCT75",
+      "A_PCT90",
+      "ANNUAL",
+      "HOURLY",
+      "year",
+      "region"
+    ],
+    "dtypes":{
+      "AREA":"int64",
+      "ST":"object",
+      "STATE":"object",
+      "OCC_CODE":"object",
+      "OCC_TITLE":"object",
+      "GROUP":"object",
+      "TOT_EMP":"float64",
+      "EMP_PRSE":"float64",
+      "MEAN_PRSE":"float64",
+      "H_MEAN":"float64",
+      "H_PCT10":"float64",
+      "H_PCT25":"float64",
+      "H_MEDIAN":"float64",
+      "H_PCT75":"float64",
+      "H_PCT90":"float64",
+      "A_MEAN":"float64",
+      "A_PCT10":"float64",
+      "A_PCT25":"float64",
+      "A_MEDIAN":"float64",
+      "A_PCT75":"float64",
+      "A_PCT90":"float64",
+      "ANNUAL":"object",
+      "HOURLY":"object",
+      "year":"int64",
+      "region":"object"
+    },
+    "year_min":2005,
+    "year_max":2024
+  },
+  "problem_statement":"A national workforce planning team wants to decide which state-occupation markets should be prioritized for recruiting, pay benchmarking, and training investment. Using 2005-2024 state-level employment and wage data, the goal is to quantify where wages are rising, which broad occupation families command durable pay premiums, and whether large labor pools come with meaningful wage tradeoffs or widening inequality.",
+  "questions":[
+    {
+      "question":"Have mean annual wages for broad occupation groups increased over time after controlling for geography and occupation mix?",
+      "method":"Log-linear fixed-effects regression",
+      "why":"It isolates the underlying time trend while controlling for stable state and occupation differences."
+    },
+    {
+      "question":"Which broad occupation groups command significantly different pay in the latest market snapshot?",
+      "method":"One-way ANOVA with Tukey HSD",
+      "why":"It compares many occupation-group means simultaneously and identifies where the largest pay gaps occur."
+    },
+    {
+      "question":"Is there a tradeoff between labor-market scale and pay after controlling for location, year, and occupation?",
+      "method":"Log-log regression with fixed effects",
+      "why":"It estimates the elasticity of wages with respect to employment scale in a way that handles skewed counts."
+    },
+    {
+      "question":"Has wage inequality within major occupation groups widened between the start and end of the sample period?",
+      "method":"Bootstrap confidence interval plus Welch hypothesis test",
+      "why":"It measures change in wage dispersion without relying on strict normality assumptions."
+    },
+    {
+      "question":"What factors make a state-occupation market likely to be a high-wage opportunity?",
+      "method":"Binomial logistic regression (GLM)",
+      "why":"It turns the decision-relevant outcome into an interpretable high-wage probability with odds ratios."
+    }
+  ]
+}
